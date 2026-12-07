@@ -475,8 +475,9 @@ async function load() {
     "제주특별자치도": "제주",
 };
 
-  return {
+    return {
     ...job,
+    category: String(job.category || "").replace(/\s*[.·ㆍ・]\s*/g, "·"),
     region: String(job.region || "")
       .split(/[,;|]+/)
       .map(r => r.trim())
