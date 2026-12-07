@@ -62,6 +62,7 @@ def xml_items(data):
 
     if code == "3" and (
         "NODATA" in message.upper()
+        or "NONEXISTDATA_ERROR" in message.upper()
         or "NO_DATA" in message.upper()
         or "데이터가 없" in message
         or "데이터 없음" in message
