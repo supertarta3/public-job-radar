@@ -61,13 +61,13 @@ def xml_items(data):
     message = root.findtext(".//resultMsg") or ""
 
     if code == "3" and (
-        "NODATA" in message.upper()
-        or "NONEXISTDATA_ERROR" in message.upper()
+        "DATA_ERROR" in message.upper()
+        or "NODATA" in message.upper()
         or "NO_DATA" in message.upper()
         or "데이터가 없" in message
         or "데이터 없음" in message
     ):
-        print("No data returned for this region")
+        print(f"No data returned: {message}")
         return []
 
     if code != "0":
