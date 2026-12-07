@@ -1,0 +1,81 @@
+name: API Connection Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-api:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test APIs
+        env:
+          ALIO_API_KEY: ${{ secrets.ALIO_API_KEY }}
+          CLEANEYE_API_KEY: ${{ secrets.CLEANEYE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.parse
+          import xml.etree.ElementTree as ET
+
+          def fetch(url, params):
+              query = urllib.parse.urlencode(params)
+              with urllib.request.urlopen(
+                  url + "?" + query, timeout=60
+              ) as response:
+                  return response.read()
+
+          success = []
+
+          try:
+              data = fetch(
+                  "https://apis.data.go.kr/1051000/recruitment/list",
+                  {
+                      "serviceKey": os.environ["ALIO_API_KEY"],
+                      "resultType": "json",
+                      "pageNo": 1,
+                      "numOfRows": 10,
+                      "ongoingYn": "Y"
+                  }
+              )
+              result = json.loads(data)
+              count = result.get("totalCount", 0)
+              print("ALIO result:", result.get("resultCode"))
+              print("ALIO total count:", count)
+              success.append(
+                  str(result.get("resultCode")) == "200"
+                  and count > 0
+              )
+          except Exception as e:
+              print("ALIO failed:", type(e).__name__)
+              success.append(False)
+
+          try:
+              data = fetch(
+                  "https://apis.data.go.kr/B551982/openApiEmployInfo/openXmlEmployInfo",
+                  {
+                      "serviceKey": os.environ["CLEANEYE_API_KEY"],
+                      "sidoCd": "007001",
+                      "type": "xml"
+                  }
+              )
+              root = ET.fromstring(data)
+              code = root.findtext(".//resultCode")
+              items = root.findall(".//item")
+              print("CLEANEYE result:", code)
+              print("CLEANEYE job count:", len(items))
+              success.append(code == "0" and len(items) > 0)
+          except Exception as e:
+              print("CLEANEYE failed:", type(e).__name__)
+              success.append(False)
+
+          if not all(success):
+              raise SystemExit(1)
+
+          print("Both APIs connected successfully!")
+          PY
