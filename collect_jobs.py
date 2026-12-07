@@ -58,9 +58,20 @@ def xml_items(data):
     root = ET.fromstring(data)
     code = root.findtext(".//resultCode")
 
+    message = root.findtext(".//resultMsg") or ""
+
+    if code == "3" and (
+        "NODATA" in message.upper()
+        or "NO_DATA" in message.upper()
+        or "데이터가 없" in message
+        or "데이터 없음" in message
+    ):
+        print("No data returned for this region")
+        return []
+
     if code != "0":
         raise RuntimeError(
-            f"XML API error: {code}"
+            f"XML API error: {code} - {message}"
         )
 
     body = root.find(".//items")
