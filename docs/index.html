@@ -1,0 +1,522 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PUBLIC JOB RADAR</title>
+
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --text: #172033;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --blue: #2563eb;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --border: #334155;
+  --blue: #60a5fa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, "Malgun Gothic", sans-serif;
+}
+header {
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+.wrap {
+  max-width: 1280px;
+  margin: auto;
+  padding: 24px;
+}
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+h1 { margin: 0; font-size: 25px; }
+h2 { font-size: 17px; }
+p { line-height: 1.6; }
+.muted { color: var(--muted); font-size: 13px; }
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+}
+.number {
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+input, select, button {
+  font: inherit;
+  color: var(--text);
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px;
+}
+input, select { width: 100%; }
+button { cursor: pointer; }
+button:hover { border-color: var(--blue); }
+.search {
+  grid-column: 1 / -1;
+  font-size: 16px;
+}
+label { font-size: 13px; }
+label input[type="checkbox"] {
+  width: auto;
+}
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 12px;
+}
+.toolbar select { width: auto; }
+.job {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+.job:hover { border-color: var(--blue); }
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tag {
+  border: 1px solid var(--border);
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.alio { color: var(--blue); }
+.cleaneye { color: #16a36a; }
+.job-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 14px 0 8px;
+  line-height: 1.5;
+}
+.job-info {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+a { color: var(--blue); text-decoration: none; }
+a:hover { text-decoration: underline; }
+details { margin-top: 15px; }
+summary { cursor: pointer; color: var(--blue); }
+.detail-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.footer {
+  text-align: center;
+  padding: 30px;
+  line-height: 2;
+}
+@media(max-width: 700px) {
+  .wrap { padding: 15px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .filters { grid-template-columns: repeat(2, 1fr); }
+  .job-title { font-size: 16px; }
+  h1 { font-size: 19px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap header-row">
+    <div>
+      <h1>PUBLIC JOB RADAR</h1>
+      <p class="muted">전국 공공기관 통합 채용정보</p>
+    </div>
+    <button id="themeButton">다크모드</button>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p id="updated" class="muted">
+    데이터를 불러오는 중입니다.
+  </p>
+
+  <section class="stats">
+    <div class="panel">
+      <span class="muted">접수 중 공고</span>
+      <div class="number" id="total">-</div>
+    </div>
+    <div class="panel">
+      <span class="muted">잡알리오</span>
+      <div class="number alio" id="alio">-</div>
+    </div>
+    <div class="panel">
+      <span class="muted">클린아이</span>
+      <div class="number cleaneye" id="cleaneye">-</div>
+    </div>
+    <div class="panel">
+      <span class="muted">신규 공고</span>
+      <div class="number" id="newCount">-</div>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>채용공고 검색</h2>
+
+    <div class="filters">
+      <input class="search" id="keyword"
+        placeholder="기관명, 공고 제목, 직무 검색">
+
+      <select id="source">
+        <option value="">전체 출처</option>
+        <option>잡알리오</option>
+        <option>클린아이</option>
+      </select>
+
+      <select id="region">
+        <option value="">전국</option>
+      </select>
+
+      <select id="employment">
+        <option value="">전체 고용형태</option>
+      </select>
+
+      <select id="category">
+        <option value="">전체 모집분야</option>
+      </select>
+
+      <label>
+        <input type="checkbox" id="onlyNew">
+        신규 공고만 보기
+      </label>
+
+      <button id="reset">검색 초기화</button>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <strong id="resultCount">검색 결과</strong>
+    <select id="sort">
+      <option value="latest">최신순</option>
+      <option value="deadline">마감 임박순</option>
+      <option value="name">기관명순</option>
+    </select>
+  </div>
+
+  <section id="jobList"></section>
+
+  <button id="more" style="width:100%" hidden>
+    공고 더 보기
+  </button>
+
+</main>
+
+<footer class="footer muted">
+  PUBLIC JOB RADAR · 공공데이터 기반<br>
+  <a href="data/active.json">접수 중 공고 데이터</a>
+  ·
+  <a href="data/new.json">신규 공고 데이터</a>
+  ·
+  <a href="data/status.json">수집 현황</a>
+  <br>
+  지원 전 반드시 기관의 원문 공고를 확인하세요.
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+let jobs = [];
+let filtered = [];
+let limit = 30;
+
+function esc(value) {
+  return String(value ?? "").replace(
+    /[&<>"']/g,
+    c => ({
+      "&":"&amp;", "<":"&lt;", ">":"&gt;",
+      '"':"&quot;", "'":"&#39;"
+    }[c])
+  );
+}
+
+function clean(value) {
+  const s = String(value ?? "").trim();
+  return s === "null" || s === "-" ? "" : s;
+}
+
+function safeUrl(value) {
+  try {
+    const u = new URL(value);
+    return ["http:", "https:"].includes(u.protocol)
+      ? u.href : "";
+  } catch {
+    return "";
+  }
+}
+
+function parts(value) {
+  return clean(value).split(/[,;|]+/)
+    .map(x => x.trim()).filter(Boolean);
+}
+
+function options(id, field) {
+  const values = [...new Set(
+    jobs.flatMap(j => parts(j[field]))
+  )].sort((a,b) => a.localeCompare(b,"ko"));
+
+  values.forEach(value => {
+    $(id).add(new Option(value,value));
+  });
+}
+
+function matches(value, selected) {
+  return !selected || parts(value).includes(selected);
+}
+
+function daysLeft(date) {
+  if (!date) return "마감일 미확인";
+
+  const today = new Intl.DateTimeFormat("sv-SE", {
+    timeZone:"Asia/Seoul",
+    year:"numeric", month:"2-digit", day:"2-digit"
+  }).format(new Date());
+
+  const days = Math.round(
+    (Date.parse(date) - Date.parse(today)) / 86400000
+  );
+
+  if (!Number.isFinite(days)) return "마감일 미확인";
+  if (days < 0) return "마감";
+  if (days === 0) return "오늘 마감";
+  return "D-" + days;
+}
+
+function detail(label, value) {
+  return clean(value)
+    ? `<h2>${esc(label)}</h2>
+       <div class="detail-text">${esc(value)}</div>`
+    : "";
+}
+
+function render() {
+  $("resultCount").textContent =
+    `검색 결과 ${filtered.length.toLocaleString()}건`;
+
+  $("jobList").innerHTML = filtered.slice(0,limit)
+    .map(j => {
+      const url = safeUrl(j.url);
+
+      return `
+      <article class="job">
+        <div class="tags">
+          <span class="tag ${
+            j.source === "잡알리오" ? "alio" : "cleaneye"
+          }">${esc(j.source)}</span>
+
+          <span class="tag">${esc(j.employment || "미확인")}</span>
+
+          <span class="tag">${esc(daysLeft(j.end_date))}</span>
+
+          ${j.is_new ? '<span class="tag">NEW</span>' : ""}
+        </div>
+
+        <div class="job-title">
+          ${esc(j.title)}
+        </div>
+
+        <strong>${esc(j.institution)}</strong>
+
+        <div class="job-info">
+          근무지역: ${esc(j.region || "미확인")}<br>
+          모집분야: ${esc(j.category || "미확인")}<br>
+          모집인원: ${esc(j.headcount || "미확인")}<br>
+          접수기간: ${esc(j.start_date || "?")}
+          ~ ${esc(j.end_date || "?")}
+        </div>
+
+        <details>
+          <summary>공고 상세정보</summary>
+          ${detail("담당업무",j.duties)}
+          ${detail("지원조건",j.requirements)}
+          ${detail("우대사항",j.preferences)}
+          ${detail("전형방법",j.selection)}
+          ${detail("보수",j.salary)}
+          <p class="muted">
+            상세 지원자격과 전형별 배점은 원문 확인 필요
+          </p>
+        </details>
+
+        ${url ? `
+          <p><a href="${esc(url)}"
+             target="_blank" rel="noopener noreferrer">
+            공식 공고 확인 →
+          </a></p>` : ""}
+      </article>`;
+    }).join("");
+
+  if (!filtered.length) {
+    $("jobList").innerHTML =
+      '<div class="panel">검색 조건에 맞는 공고가 없습니다.</div>';
+  }
+
+  $("more").hidden = limit >= filtered.length;
+}
+
+function applyFilters() {
+  const q = $("keyword").value.toLowerCase().trim();
+
+  filtered = jobs.filter(j => {
+    const haystack = [
+      j.institution,j.title,j.category,j.region,
+      j.employment,j.duties
+    ].join(" ").toLowerCase();
+
+    return (
+      (!q || haystack.includes(q)) &&
+      (!$("source").value || j.source === $("source").value) &&
+      matches(j.region,$("region").value) &&
+      matches(j.employment,$("employment").value) &&
+      matches(j.category,$("category").value) &&
+      (!$("onlyNew").checked || j.is_new)
+    );
+  });
+
+  const mode = $("sort").value;
+
+  filtered.sort((a,b) => {
+    if (mode === "deadline") {
+      return (a.end_date || "9999")
+        .localeCompare(b.end_date || "9999");
+    }
+
+    if (mode === "name") {
+      return String(a.institution)
+        .localeCompare(String(b.institution),"ko");
+    }
+
+    return String(b.start_date || "")
+      .localeCompare(String(a.start_date || ""));
+  });
+
+  limit = 30;
+  render();
+}
+
+async function load() {
+  try {
+    const [dataResponse,statusResponse] =
+      await Promise.all([
+        fetch("data/active.json",{cache:"no-store"}),
+        fetch("data/status.json",{cache:"no-store"})
+      ]);
+
+    if (!dataResponse.ok || !statusResponse.ok)
+      throw new Error("데이터 조회 실패");
+
+    jobs = await dataResponse.json();
+    const status = await statusResponse.json();
+
+    if (!Array.isArray(jobs))
+      throw new Error("데이터 형식 오류");
+
+    $("total").textContent = jobs.length.toLocaleString();
+
+    $("alio").textContent =
+      jobs.filter(j => j.source === "잡알리오")
+        .length.toLocaleString();
+
+    $("cleaneye").textContent =
+      jobs.filter(j => j.source === "클린아이")
+        .length.toLocaleString();
+
+    $("newCount").textContent =
+      jobs.filter(j => j.is_new).length.toLocaleString();
+
+    $("updated").textContent =
+      "마지막 수집 기준: " +
+      new Date(status.updated_at).toLocaleString("ko-KR",{
+        timeZone:"Asia/Seoul"
+      });
+
+    options("region","region");
+    options("employment","employment");
+    options("category","category");
+    applyFilters();
+
+  } catch(error) {
+    $("updated").textContent = "데이터를 불러오지 못했습니다.";
+    $("jobList").textContent = error.message;
+  }
+}
+
+["keyword","source","region","employment",
+ "category","onlyNew","sort"].forEach(id => {
+  $(id).addEventListener("input",applyFilters);
+});
+
+$("reset").onclick = () => {
+  ["keyword","source","region","employment",
+   "category"].forEach(id => $(id).value = "");
+  $("onlyNew").checked = false;
+  $("sort").value = "latest";
+  applyFilters();
+};
+
+$("more").onclick = () => {
+  limit += 30;
+  render();
+};
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  $("themeButton").textContent =
+    theme === "dark" ? "라이트모드" : "다크모드";
+  localStorage.setItem("theme",theme);
+}
+
+$("themeButton").onclick = () => {
+  setTheme(
+    document.documentElement.dataset.theme === "dark"
+      ? "light" : "dark"
+  );
+};
+
+setTheme(localStorage.getItem("theme") || "light");
+load();
+</script>
+
+</body>
+</html>
