@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10T08:53:20.696619+09:00",
+  "updated_at": "2026-12-11T09:00:40.717364+09:00",
   "success": true,
   "first_run": false,
-  "alio_count": 569,
-  "cleaneye_count": 637,
+  "alio_count": 550,
+  "cleaneye_count": 641,
   "region_count": 17,
   "regions": {
     "007001": "서울특별시",
@@ -24,8 +24,8 @@
     "007016": "제주특별자치도",
     "007017": "세종특별자치시"
   },
-  "total_count": 1206,
-  "active_count": 1158,
-  "new_count": 92,
+  "total_count": 1191,
+  "active_count": 1149,
+  "new_count": 68,
   "scope": "ALIO ongoing notices and CLEANEYE regional API results"
 }
