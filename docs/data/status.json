@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:21:08.846524+09:00",
+  "updated_at": "2026-12-19T15:50:20.517754+09:00",
   "success": true,
   "first_run": false,
   "alio_count": 423,
@@ -26,6 +26,7 @@
   },
   "total_count": 828,
   "active_count": 797,
-  "new_count": 74,
+  "upcoming_count": 31,
+  "new_count": 0,
   "scope": "ALIO ongoing notices and CLEANEYE regional API results"
 }
