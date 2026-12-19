@@ -53,7 +53,7 @@ p { line-height: 1.6; }
 .muted { color: var(--muted); font-size: 13px; }
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 14px;
   margin-bottom: 24px;
 }
@@ -181,6 +181,10 @@ summary { cursor: pointer; color: var(--blue); }
       <div class="number" id="total">-</div>
     </div>
     <div class="panel">
+      <span class="muted">접수 예정 공고</span>
+      <div class="number alio" id="upcomingCount">-</div>
+    </div>
+    <div class="panel">
       <span class="muted">잡알리오</span>
       <div class="number alio" id="alio">-</div>
     </div>
@@ -200,6 +204,13 @@ summary { cursor: pointer; color: var(--blue); }
     <div class="filters">
       <input class="search" id="keyword"
         placeholder="기관명, 공고 제목, 직무 검색">
+
+      <select id="jobStatus">
+        <option value="">전체 접수 상태</option>
+        <option value="active">접수 중</option>
+        <option value="upcoming">접수 예정</option>
+      </select>
+
 
       <select id="source">
         <option value="">전체 출처</option>
@@ -348,7 +359,10 @@ function render() {
 
           <span class="tag">${esc(j.employment || "미확인")}</span>
 
-          <span class="tag">${esc(daysLeft(j.end_date))}</span>
+          ${j.jobStatus === "upcoming"
+  ? '<span class="tag alio">접수 예정</span>'
+  : `<span class="tag">${esc(daysLeft(j.end_date))}</span>`
+}
 
           ${j.is_new ? '<span class="tag">NEW</span>' : ""}
         </div>
@@ -406,6 +420,7 @@ function applyFilters() {
 
     return (
       (!q || haystack.includes(q)) &&
+      (!$("jobStatus").value || j.jobStatus === $("jobStatus").value) &&
       (!$("source").value || j.source === $("source").value) &&
       matches(j.region,$("region").value) &&
       matches(j.employment,$("employment").value) &&
@@ -437,16 +452,23 @@ function applyFilters() {
 
 async function load() {
   try {
-    const [dataResponse,statusResponse] =
+    const [dataResponse,statusResponse,upcomingResponse] =
       await Promise.all([
         fetch("data/active.json",{cache:"no-store"}),
-        fetch("data/status.json",{cache:"no-store"})
+        fetch("data/status.json",{cache:"no-store"}),
+        fetch("data/upcoming.json",{cache:"no-store"})
       ]);
 
-    if (!dataResponse.ok || !statusResponse.ok)
+    if (!dataResponse.ok || !statusResponse.ok || !upcomingResponse.ok)
       throw new Error("데이터 조회 실패");
 
-    jobs = (await dataResponse.json()).map(job => {
+    const activeJobs = await dataResponse.json();
+    const upcomingJobs = await upcomingResponse.json();
+
+    jobs = [
+      ...activeJobs.map(j => ({...j, jobStatus: "active"})),
+      ...upcomingJobs.map(j => ({...j, jobStatus: "upcoming"}))
+    ].map(job => {
   const regionMap = {
     "서울특별시": "서울",
     "부산광역시": "부산",
@@ -491,14 +513,18 @@ async function load() {
     if (!Array.isArray(jobs))
       throw new Error("데이터 형식 오류");
 
-    $("total").textContent = jobs.length.toLocaleString();
+    $("total").textContent =
+      activeJobs.length.toLocaleString();
+
+    $("upcomingCount").textContent =
+      upcomingJobs.length.toLocaleString();
 
     $("alio").textContent =
-      jobs.filter(j => j.source === "잡알리오")
+      activeJobs.filter(j => j.source === "잡알리오")
         .length.toLocaleString();
 
     $("cleaneye").textContent =
-      jobs.filter(j => j.source === "클린아이")
+      activeJobs.filter(j => j.source === "클린아이")
         .length.toLocaleString();
 
     $("newCount").textContent =
@@ -521,13 +547,13 @@ async function load() {
   }
 }
 
-["keyword","source","region","employment",
+["keyword","jobStatus","source","region","employment",
  "category","onlyNew","sort"].forEach(id => {
   $(id).addEventListener("input",applyFilters);
 });
 
 $("reset").onclick = () => {
-  ["keyword","source","region","employment",
+  ["keyword","jobStatus","source","region","employment",
    "category"].forEach(id => $(id).value = "");
   $("onlyNew").checked = false;
   $("sort").value = "latest";
