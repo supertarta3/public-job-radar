@@ -369,6 +369,24 @@ def is_active(job):
 
     return True
 
+def is_upcoming(job):
+    if job.get("status") in (
+        "모집마감",
+        "채용마감",
+        "마감"
+    ):
+        return False
+
+    start = job.get("start_date", "")
+    end = job.get("end_date", "")
+
+    return bool(
+        start
+        and start > TODAY.isoformat()
+        and (not end or end >= start)
+    )
+
+
 
 def save_json(filename, data):
     path = DATA_DIR / filename
@@ -436,6 +454,11 @@ def main():
         if is_active(job)
     ]
 
+    upcoming = [
+        job for job in jobs
+        if is_upcoming(job)
+    ]
+
     new = [
         job for job in jobs
         if job["is_new"]
@@ -451,6 +474,7 @@ def main():
         "regions": regions,
         "total_count": len(jobs),
         "active_count": len(active),
+        "upcoming_count": len(upcoming),
         "new_count": len(new),
         "scope": (
             "ALIO ongoing notices and "
@@ -464,6 +488,7 @@ def main():
 
     save_json("all.json", jobs)
     save_json("active.json", active)
+    save_json("upcoming.json", upcoming)
     save_json("new.json", new)
     save_json(
         "seen_ids.json",
