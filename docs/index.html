@@ -205,11 +205,7 @@ summary { cursor: pointer; color: var(--blue); }
       <input class="search" id="keyword"
         placeholder="기관명, 공고 제목, 직무 검색">
 
-      <select id="jobStatus">
-        <option value="">전체 접수 상태</option>
-        <option value="active">접수 중</option>
-        <option value="upcoming">접수 예정</option>
-      </select>
+      
 
 
       <select id="source">
@@ -229,13 +225,18 @@ summary { cursor: pointer; color: var(--blue); }
       <select id="category">
         <option value="">전체 모집분야</option>
       </select>
+      <select id="jobStatus">
+  <option value="">전체 접수 상태</option>
+  <option value="active">접수 중</option>
+  <option value="upcoming">접수 예정</option>
+</select>
 
       <label>
         <input type="checkbox" id="onlyNew">
         신규 공고만 보기
       </label>
 
-      <button id="reset">검색 초기화</button>
+      <button id="reset" style="grid-column: 1 / -1;">검색 초기화</button>
     </div>
   </section>
 
