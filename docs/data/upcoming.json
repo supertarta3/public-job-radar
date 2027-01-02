@@ -59,7 +59,7 @@
       "NO": "83009",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82969",
@@ -245,7 +245,7 @@
       "NO": "83008",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82966",
@@ -352,7 +352,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -401,7 +401,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -450,7 +450,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -499,7 +499,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -565,7 +565,7 @@
       "NO": "83002",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82981",
@@ -689,7 +689,7 @@
       "NO": "83014",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82961",
@@ -1247,7 +1247,7 @@
       "NO": "83007",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82941",
@@ -1495,7 +1495,7 @@
       "NO": "83011",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83010",
@@ -1557,7 +1557,7 @@
       "NO": "83010",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82995",
@@ -1619,7 +1619,7 @@
       "NO": "82995",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82994",
@@ -1681,7 +1681,7 @@
       "NO": "82994",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82993",
@@ -1743,7 +1743,7 @@
       "NO": "82993",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82959",

@@ -59,7 +59,7 @@
       "NO": "83009",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82969",
@@ -245,7 +245,7 @@
       "NO": "83008",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82966",
@@ -352,7 +352,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -401,7 +401,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -450,7 +450,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -499,7 +499,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -565,7 +565,7 @@
       "NO": "83002",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82981",
@@ -689,7 +689,7 @@
       "NO": "83014",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82961",
@@ -1247,7 +1247,7 @@
       "NO": "83007",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82941",
@@ -1495,7 +1495,7 @@
       "NO": "83011",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83010",
@@ -1557,7 +1557,7 @@
       "NO": "83010",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82995",
@@ -1619,7 +1619,7 @@
       "NO": "82995",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82994",
@@ -1681,7 +1681,7 @@
       "NO": "82994",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82993",
@@ -1743,7 +1743,7 @@
       "NO": "82993",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82959",
@@ -3400,11 +3400,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 28,
+      "decimalDay": 27,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308585",
@@ -3449,11 +3449,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308584",
@@ -3498,11 +3498,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 42,
+      "decimalDay": 41,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308572",
@@ -3547,11 +3547,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 30,
+      "decimalDay": 29,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308551",
@@ -3596,11 +3596,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 30,
+      "decimalDay": 29,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308444",
@@ -3645,11 +3645,11 @@
       "acbgCondNmLst": "고졸",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 180,
+      "decimalDay": 179,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83015",
@@ -3711,7 +3711,7 @@
       "NO": "83015",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83013",
@@ -3773,7 +3773,7 @@
       "NO": "83013",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83012",
@@ -3835,7 +3835,7 @@
       "NO": "83012",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83006",
@@ -3897,7 +3897,7 @@
       "NO": "83006",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83005",
@@ -3959,7 +3959,7 @@
       "NO": "83005",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83004",
@@ -4021,7 +4021,7 @@
       "NO": "83004",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83003",
@@ -4083,7 +4083,7 @@
       "NO": "83003",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83001",
@@ -4145,7 +4145,7 @@
       "NO": "83001",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-83000",
@@ -4207,7 +4207,7 @@
       "NO": "83000",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82999",
@@ -4269,7 +4269,7 @@
       "NO": "82999",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82998",
@@ -4331,7 +4331,7 @@
       "NO": "82998",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82997",
@@ -4393,7 +4393,7 @@
       "NO": "82997",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82992",
@@ -4455,7 +4455,7 @@
       "NO": "82992",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82991",
@@ -4517,7 +4517,7 @@
       "NO": "82991",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82990",
@@ -4579,7 +4579,7 @@
       "NO": "82990",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82988",
@@ -4641,7 +4641,7 @@
       "NO": "82988",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82987",
@@ -4703,7 +4703,7 @@
       "NO": "82987",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82986",
@@ -4765,7 +4765,7 @@
       "NO": "82986",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82985",
@@ -4827,7 +4827,7 @@
       "NO": "82985",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82984",
@@ -4889,7 +4889,7 @@
       "NO": "82984",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82983",
@@ -4951,7 +4951,7 @@
       "NO": "82983",
       "UPD_DATE": "2026-12-31"
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "cleaneye-82982",
@@ -5864,11 +5864,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308582",
@@ -5913,11 +5913,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308581",
@@ -5962,11 +5962,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 미첨부 사유: 온라인 채용사이트 입사지원 양식 활용\r\n직무기술서 미첨부 사유: 직무기술서 미도입",
       "ongoingYn": "Y",
-      "decimalDay": 17,
+      "decimalDay": 16,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308580",
@@ -6011,11 +6011,11 @@
       "acbgCondNmLst": "고졸,대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308579",
@@ -6060,11 +6060,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308577",
@@ -6109,11 +6109,11 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308576",
@@ -6158,11 +6158,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308575",
@@ -6207,11 +6207,11 @@
       "acbgCondNmLst": "고졸",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308573",
@@ -6256,11 +6256,11 @@
       "acbgCondNmLst": "고졸",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308571",
@@ -6305,11 +6305,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308570",
@@ -6354,11 +6354,11 @@
       "acbgCondNmLst": "학력무관,중졸이하,고졸,대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": "- 온라인 채용시스템을 통한 입사지원으로 별도의 입사지원서 없음\r\n- 직무기술서는 채용공고에 하단에 포함되어 있음",
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308569",
@@ -6403,11 +6403,11 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308568",
@@ -6452,11 +6452,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308567",
@@ -6501,11 +6501,11 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308566",
@@ -6550,11 +6550,11 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308565",
@@ -6599,11 +6599,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308564",
@@ -6648,11 +6648,11 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308563",
@@ -6697,11 +6697,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308562",
@@ -6746,11 +6746,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308561",
@@ -6795,11 +6795,11 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": "(입사지원서) 온라인 형식 입사지원에 따른 지원서 파일 미등록",
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308560",
@@ -6844,11 +6844,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308559",
@@ -6893,11 +6893,11 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308558",
@@ -6942,11 +6942,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308557",
@@ -6991,11 +6991,11 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308556",
@@ -7040,11 +7040,11 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308554",
@@ -7089,11 +7089,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308553",
@@ -7138,11 +7138,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308552",
@@ -7187,11 +7187,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "해당없음",
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308549",
@@ -7236,11 +7236,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 363,
+      "decimalDay": 362,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308548",
@@ -7285,11 +7285,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308547",
@@ -7334,11 +7334,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308546",
@@ -7383,11 +7383,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308545",
@@ -7432,11 +7432,11 @@
       "acbgCondNmLst": "대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308544",
@@ -7481,11 +7481,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308539",
@@ -7530,11 +7530,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308538",
@@ -7579,11 +7579,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308537",
@@ -7628,7 +7628,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -7677,7 +7677,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -7726,7 +7726,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -7775,7 +7775,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -7824,7 +7824,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -7873,7 +7873,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
@@ -7922,7 +7922,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -7971,7 +7971,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -8020,7 +8020,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -9495,7 +9495,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -9544,7 +9544,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -9593,7 +9593,7 @@
       "acbgCondNmLst": "대졸(4년),석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -9642,7 +9642,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -9691,7 +9691,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
@@ -9740,7 +9740,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -9789,7 +9789,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -9838,7 +9838,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -9887,7 +9887,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -9936,7 +9936,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -9985,7 +9985,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "기간제 채용으로 직무기술서 미제공",
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -10034,7 +10034,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "○ 입사지원서: 채용사이트 내 직접 작성으로 인하여 미첨부\r\n○ 직무기술서: 별도의 직무기술서 없음(공고문 내 기재)",
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -10083,7 +10083,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -10132,7 +10132,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -10181,7 +10181,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -10230,7 +10230,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -10279,7 +10279,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -10328,7 +10328,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -10377,7 +10377,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 미첨부 사유: 온라인 입사 지원 시스템 별도 구축(온라인으로만 접수)",
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -10426,7 +10426,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
@@ -10475,7 +10475,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 미첨부 사유: 입사지원 사이트(http://www.comwel.or.kr/recruit) 전산접수만 가능",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -10524,7 +10524,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -10573,7 +10573,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -10622,7 +10622,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -10671,7 +10671,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -10720,7 +10720,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -10769,7 +10769,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -10818,7 +10818,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -10867,7 +10867,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -10916,7 +10916,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -10965,7 +10965,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": "채용사이트 참고 (https://kcesi.brms.kr)",
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -11014,7 +11014,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11063,7 +11063,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11112,7 +11112,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11161,7 +11161,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11210,7 +11210,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11259,7 +11259,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -11308,7 +11308,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -11357,7 +11357,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -11406,7 +11406,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -11455,7 +11455,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11504,7 +11504,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -11553,7 +11553,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": "직무기술서-응시서류 양식 내 포함",
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -11602,7 +11602,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
@@ -13263,7 +13263,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -13312,7 +13312,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -13361,7 +13361,7 @@
       "acbgCondNmLst": "대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -13410,7 +13410,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 49,
+      "decimalDay": 48,
       "files": [],
       "steps": []
     },
@@ -13459,7 +13459,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -13508,7 +13508,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -13557,7 +13557,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -13606,7 +13606,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -13655,7 +13655,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -13704,7 +13704,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -13753,7 +13753,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -13802,7 +13802,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -13851,7 +13851,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -13900,7 +13900,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -13949,7 +13949,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -13998,7 +13998,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -14047,7 +14047,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -14096,7 +14096,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -14145,7 +14145,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -14194,7 +14194,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -14243,7 +14243,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -14292,7 +14292,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 13,
+      "decimalDay": 12,
       "files": [],
       "steps": []
     },
@@ -14341,7 +14341,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -14390,7 +14390,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -14439,7 +14439,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -14488,7 +14488,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -14537,7 +14537,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 16,
+      "decimalDay": 15,
       "files": [],
       "steps": []
     },
@@ -14586,7 +14586,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "기간제 채용으로 직무기술서 미제공",
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -14635,7 +14635,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": "-",
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -14684,7 +14684,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -14733,7 +14733,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 12,
+      "decimalDay": 11,
       "files": [],
       "steps": []
     },
@@ -14782,7 +14782,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -17001,7 +17001,7 @@
       "acbgCondNmLst": "대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17050,7 +17050,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "별도 사이트에서 온라인 지원",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17099,7 +17099,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "별도 사이트에서 온라인 지원",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17148,7 +17148,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17197,7 +17197,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -17246,7 +17246,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17295,7 +17295,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17344,7 +17344,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": ".",
       "ongoingYn": "Y",
-      "decimalDay": 14,
+      "decimalDay": 13,
       "files": [],
       "steps": []
     },
@@ -17393,7 +17393,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17442,7 +17442,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17491,7 +17491,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "온라인 지원으로 입사지원서 미첨부, 세부사항은 채용사이트 참고",
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -17540,7 +17540,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "입사지원서 : 온라인 지원, 별도 양식 없음",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17589,7 +17589,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -17638,7 +17638,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -17687,7 +17687,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -17736,7 +17736,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": "입사지원서: 별도의 온라인 채용사이트를 통해 접수",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17785,7 +17785,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17834,7 +17834,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": "입사지원서: 별도의 온라인 채용사이트를 통해 접수",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17883,7 +17883,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17932,7 +17932,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -17981,7 +17981,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18030,7 +18030,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18079,7 +18079,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18128,7 +18128,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18177,7 +18177,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18226,7 +18226,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18275,7 +18275,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18324,7 +18324,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 28,
+      "decimalDay": 27,
       "files": [],
       "steps": []
     },
@@ -18373,7 +18373,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18422,7 +18422,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -18471,7 +18471,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -18520,7 +18520,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -18569,7 +18569,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 미첨부사유: 온라인 입사지원 시스템을 통해 접수(https://recruit.incruit.com/nps/job)",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -18618,7 +18618,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -18667,7 +18667,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -18716,7 +18716,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 19,
+      "decimalDay": 18,
       "files": [],
       "steps": []
     },
@@ -18765,7 +18765,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
@@ -18814,7 +18814,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18863,7 +18863,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -18912,7 +18912,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -18961,7 +18961,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -19010,7 +19010,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -19059,7 +19059,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -19108,7 +19108,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -19157,7 +19157,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -19206,7 +19206,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -19255,7 +19255,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -19304,7 +19304,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -19353,7 +19353,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -19526,7 +19526,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 2,
+      "decimalDay": 1,
       "files": [],
       "steps": []
     },
@@ -20691,11 +20691,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308542",
@@ -20740,11 +20740,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308541",
@@ -20789,11 +20789,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308540",
@@ -20838,11 +20838,11 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "alio-308382",
@@ -20887,7 +20887,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -20936,7 +20936,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -20985,7 +20985,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -21034,7 +21034,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -21083,7 +21083,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -21132,7 +21132,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "기간제 채용으로 직무기술서 미제공",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -21181,7 +21181,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
@@ -21230,7 +21230,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
@@ -21279,7 +21279,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 9,
+      "decimalDay": 8,
       "files": [],
       "steps": []
     },
@@ -21328,7 +21328,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -21377,7 +21377,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -21426,7 +21426,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -21475,7 +21475,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -21524,7 +21524,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -21573,7 +21573,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -21622,7 +21622,7 @@
       "acbgCondNmLst": "고졸",
       "nonatchRsn": "입사지원서는 홈페이지(원본 URL 참조) 원서접수시스템을 통한 입력",
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -21671,7 +21671,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -21720,7 +21720,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "해당사항 없음",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -21769,7 +21769,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -21818,7 +21818,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "2027년 한국학중앙연구원 연구처 청년인턴 공개채용과 관련하여 공고문에 담당업무 등이 명확히 기재되어 있으므로 별도의 직무기술서는 첨부하지 않음",
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -21867,7 +21867,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서는 응시사이트(https://kipf.recruiter.co.kr/)를 통해 온라인 접수",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -21916,7 +21916,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "\r\n\r\n입사지원서의 경우, 채용사이트 직접 지원으로 미첨부",
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -21965,7 +21965,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 31,
+      "decimalDay": 30,
       "files": [],
       "steps": []
     },
@@ -22014,7 +22014,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -22063,7 +22063,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -22112,7 +22112,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -22161,7 +22161,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -22210,7 +22210,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -22259,7 +22259,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -22308,7 +22308,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -22357,7 +22357,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 35,
+      "decimalDay": 34,
       "files": [],
       "steps": []
     },
@@ -22406,7 +22406,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 28,
+      "decimalDay": 27,
       "files": [],
       "steps": []
     },
@@ -22455,7 +22455,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 35,
+      "decimalDay": 34,
       "files": [],
       "steps": []
     },
@@ -22504,7 +22504,7 @@
       "acbgCondNmLst": "대졸(2~3년),대졸(4년)",
       "nonatchRsn": "2027년 한국학중앙연구원 장서각 보존처리 청년인턴 공개채용과 관련하여 공고문에 담당업무 등이 명확히 기재되어 있으므로 별도의 직무기술서는 첨부하지 않음.",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -25529,7 +25529,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -25578,7 +25578,7 @@
       "acbgCondNmLst": "학력무관,박사",
       "nonatchRsn": "입사지원서는 온라인 입사지원시스템으로만 접수 (접수처 : https://tipa.careerlink.kr/)",
       "ongoingYn": "Y",
-      "decimalDay": 17,
+      "decimalDay": 16,
       "files": [],
       "steps": []
     },
@@ -25627,7 +25627,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -25676,7 +25676,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -25725,7 +25725,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -25774,7 +25774,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -25823,7 +25823,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -25872,7 +25872,7 @@
       "acbgCondNmLst": "대졸(4년),석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -25921,7 +25921,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -25970,7 +25970,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -26019,7 +26019,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -26068,7 +26068,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -26117,7 +26117,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -26166,7 +26166,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -26215,7 +26215,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -26264,7 +26264,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -26313,7 +26313,7 @@
       "acbgCondNmLst": "석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -26362,7 +26362,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -26411,7 +26411,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 2,
+      "decimalDay": 1,
       "files": [],
       "steps": []
     },
@@ -26460,7 +26460,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -26509,7 +26509,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -26558,7 +26558,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -26607,7 +26607,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원시 채용 홈페이지 내 입사지원 화면을 통해 접수하며, 별도 입사지원서 서식 없음(입사지원화면 예시 첨부)",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -26656,7 +26656,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": ".",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -26721,68 +26721,6 @@
       "ADDRESS": "인천광역시 서해구 봉수대로 806 인천아시아드주경기장 4층",
       "NO": "82894",
       "UPD_DATE": "2026-12-28"
-    },
-    "is_new": false
-  },
-  {
-    "id": "cleaneye-82762",
-    "source": "클린아이",
-    "institution": "남양주도시공사",
-    "title": "남양주도시공사 2026년도 하반기 일반직 직원（역무8급, 공업8급） 공개경쟁채용 공고 최종합격자 공고",
-    "region": "경기도",
-    "employment": "일반정규직",
-    "category": "기타",
-    "headcount": "6",
-    "status": "모집중",
-    "start_date": "2026-12-22",
-    "end_date": "2027-01-01",
-    "salary": "3400만원 이상",
-    "requirements": "철도 역사의 교대근무 특성 상 관내 거주 필요(역무8급 한정)",
-    "preferences": "null",
-    "selection": "-",
-    "duties": "공고문 참조",
-    "url": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82762",
-    "raw": {
-      "ENT_NAME": "남양주도시공사",
-      "ENT_TITLE": "남양주도시공사 2026년도 하반기 일반직 직원（역무8급, 공업8급） 공개경쟁채용 공고 최종합격자 공고",
-      "ENT_GB": "지방공사",
-      "ENT_KIND": "기타공사",
-      "SIDO_CD": "경기도",
-      "STATUS": "모집중",
-      "EMPYEAR": "2026",
-      "ENT_RECRUIT": "기타",
-      "EMPLOY_NUM": "6",
-      "EMPLOY_GB": "신입",
-      "JOB_TYPE": "일반정규직",
-      "RE_MAN_YN": "N",
-      "POSITION": "대리, 주임",
-      "YEARINCOME": "3400만원 이상",
-      "OFFICE_HOURS": "null",
-      "WORK_PLACE": "null",
-      "DUTY_DETAIL": "공고문 참조",
-      "RETIREMENT": "60",
-      "JUDGE_METHOD": "-",
-      "LOCAL_YN": "Y",
-      "LOCAL_NAME": "경기도 남양주시",
-      "LOCAL_REASON": "철도 역사의 교대근무 특성 상 관내 거주 필요(역무8급 한정)",
-      "ENT_LICENSE1": "공조냉동기계 기능사 이상(역무8급 한정)",
-      "ENT_LICENSE2": "-",
-      "ENT_LICENSE3": "-",
-      "ENT_LICENSE4": "-",
-      "SPECIAL_ITEM": "null",
-      "PUB_DATE": "2026-12-22",
-      "PUB_END_DATE": "2027-01-01",
-      "ACCUSATION": "최종합격자 공고문(https://www.ncuc.or.kr/main/261?action=read&action-value=43b7b0a2e4fbe761c07f299374953559) 참조",
-      "REFERENCE": "031-560-1034 ",
-      "EXHIBIT": "응시원서, 개인정보수집동의서, 자기소개서 등",
-      "JOB_SEEK_ETC": "남양주도시공사 공고 제2026-516호\n\n- 2026년도 하반기 남양주도시공사 일반직 직원\n（역무8급, 공업8급） 공개경쟁채용 공고 - 최종합격자 공고\n\n2026년도 하반기 남양주도시공사 일반직 직원（역무8급, 공업8급） 공개경쟁채용의\n최종합격자 및 임용등록 일정을 다음과 같이 공고합니다.\n\n2026년 12월 22일\n남양주도시공사 사장\n\n* 자세한 사항은 남양주도시공사 홈페이지 채용 게시판을 참고해주시기 바랍니다.",
-      "FILE_NAME1": "최종합격자 공고문.pdf",
-      "FILE_NAME2": "-",
-      "FILE_NAME3": "-",
-      "URL": "https://job.cleaneye.go.kr/user/ypCareersData.do?idx=82762",
-      "ADDRESS": "경기도 남양주시 다산지금로36번길 21-8, 801호",
-      "NO": "82762",
-      "UPD_DATE": "2026-12-22"
     },
     "is_new": false
   },
@@ -27573,7 +27511,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -27622,7 +27560,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -27671,7 +27609,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -27720,7 +27658,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": "입사지원서 파일 미첨부: 온라인 지원, 하단 원본 URL 확인",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -27769,7 +27707,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 파일 미첨부: 온라인 지원, 하단 원본 URL 확인",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -27818,7 +27756,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 파일 미첨부: 온라인 지원, 하단 원본 URL 확인",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -27867,7 +27805,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 파일 미첨부: 온라인 지원, 하단 원본 URL 확인",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -27916,7 +27854,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 파일 미첨부: 온라인 지원, 하단 원본 URL 확인",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -27965,7 +27903,7 @@
       "acbgCondNmLst": "석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28014,7 +27952,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서의 경우, 채용사이트 직접 지원으로 미첨부\r\n",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -28063,7 +28001,7 @@
       "acbgCondNmLst": "석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28112,7 +28050,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28161,7 +28099,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28210,7 +28148,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28259,7 +28197,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28308,7 +28246,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28357,7 +28295,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28406,7 +28344,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "입사지원서는 채용사이트 내 작성으로 미첨부함. (채용사이트를 통한 온라인 입사지원만 가능)",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -28455,7 +28393,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 11,
+      "decimalDay": 10,
       "files": [],
       "steps": []
     },
@@ -28504,7 +28442,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -28553,7 +28491,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -28602,7 +28540,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서는 홈페이지(온라인)를 통해 작성하므로 미첨부하였음.",
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28651,7 +28589,7 @@
       "acbgCondNmLst": "대졸(2~3년),대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 7,
+      "decimalDay": 6,
       "files": [],
       "steps": []
     },
@@ -28700,7 +28638,7 @@
       "acbgCondNmLst": "학력무관,석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -28749,7 +28687,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": "입사지원서는 온라인 지원서로 작성하여 미첨부함",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -28798,7 +28736,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28847,7 +28785,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서 파일 미첨부: 온라인 지원, 하단 원본 URL 확인",
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -28896,7 +28834,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": ".",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -28945,7 +28883,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "기간제 채용으로 직무기술서 미제공",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -28994,7 +28932,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -29043,7 +28981,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 17,
+      "decimalDay": 16,
       "files": [],
       "steps": []
     },
@@ -29092,7 +29030,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -29141,7 +29079,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -29190,7 +29128,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -29239,7 +29177,7 @@
       "acbgCondNmLst": "대졸(2~3년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -29660,7 +29598,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": "온라인 입사지원서 사용, 별도 직무기술서 없음(인턴 채용 건으로 공고문 상 업무내용 기재됨)",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -29709,7 +29647,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -29758,7 +29696,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -29807,7 +29745,7 @@
       "acbgCondNmLst": "대졸(4년),석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -29856,7 +29794,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -29905,7 +29843,7 @@
       "acbgCondNmLst": "고졸,대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -29954,7 +29892,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -30003,7 +29941,7 @@
       "acbgCondNmLst": "학력무관,대졸(4년),석사",
       "nonatchRsn": "채용관리 서비스 사용에 따른 입사지원서 미첨부",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30052,7 +29990,7 @@
       "acbgCondNmLst": "학력무관,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -30101,7 +30039,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "채용 공고문 상 직무기술서 내용이 포함되어 있어 별도의 파일없이 공고함",
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -30150,7 +30088,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30199,7 +30137,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30248,7 +30186,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30297,7 +30235,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30346,7 +30284,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": "입사지원서: 별도의 온라인 채용사이트를 통해 접수",
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -30395,7 +30333,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30444,7 +30382,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -30493,7 +30431,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -30542,7 +30480,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30591,7 +30529,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -30640,7 +30578,7 @@
       "acbgCondNmLst": "석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30689,7 +30627,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30738,7 +30676,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30787,7 +30725,7 @@
       "acbgCondNmLst": "고졸,대졸(2~3년),대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30836,7 +30774,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -30885,7 +30823,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31120,7 +31058,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 1,
+      "decimalDay": 0,
       "files": [],
       "steps": []
     },
@@ -31169,7 +31107,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31218,7 +31156,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31267,56 +31205,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
-      "files": [],
-      "steps": []
-    },
-    "is_new": false
-  },
-  {
-    "id": "alio-308206",
-    "source": "잡알리오",
-    "institution": "강원대학교병원",
-    "title": "2026-52(중증 장애인 청년인턴) 채용공고",
-    "region": "강원",
-    "employment": "청년인턴(체험형)",
-    "category": "보건.의료",
-    "headcount": "4",
-    "start_date": "2026-12-18",
-    "end_date": "2027-01-01",
-    "requirements": "? 임용예정일(2027년 1월 15일 기준 「청년고용촉진 특별법 시행령」 제2조에 따른 만 15세 이상 만 34세 이하인 자)\r\n   ※ 「제대군인지원에 관한 법률」 제16조 및 동법 제2조에 따른 ‘제대군인’ 및 「병역법」 제26조 제1항 각 호에 해당하여 복무를 완료한 ‘사회복무요원’은 지원 가능 연령이 다음과 같이 연장됨\r\n(복무기간) 1년 미만: 1세 / 1년 이상 2년 미만: 2세 / 2년 이상: 3세\r\n?「장애인고용촉진 및 직업재활법」상 중증 장애인\r\n? 임용일부터 근무가 가능한 자\r\n? 본원 「인사규정」 제22조의 임용결격사유에 해당하지 않는 자",
-    "preferences": "보훈, 장애인",
-    "selection": "[서류전형]\r\nㅇ 합격자 선발 방법\r\n - 지원 요건 흠결 등 특별한 사정이 없고 자기소개서 성실 작성 여부가 확인되면 합격(적부평가로 합격자 배수 없음)\r\n   - 필수 제출서류 중 누락된 서류가 있거나, 자기소개서에 응답하지 않은 항목이 있을 경우 불합격\r\nㅇ 주의사항\r\n - 필수 지원 자격 외 지원자가 추가로 기재한 내역은 전형 평가에 반영하지 않고 면접전형에서 참고자료로 활용함\r\n - 지원서에 첨부하는 증빙서류는 지원 자격 및 가점 대상자 확인에만 사용되며 면접 등 평가위원에게 일절 공개하지 않음\r\nㅇ 합격자 발표 예정일: 2027.01.05.\r\n\r\n[면접전형]\r\nㅇ 전형 예정일: 2027.01.06.\r\nㅇ 서류전형 합격자에 한하여 일정 및 장소(본원 예정) 개별 안내 \r\nㅇ 평가 방법\r\n - 인성면접 또는 경험행동면접(조직적합성, 직무능력 등 평가)\r\n - 면접은 직종별 응시 인원에 따라 다대다 또는 다대일 방식으로 진행\r\n- 평가항목: 조직적합성, 인성 및 태도, 직무수행능력, 의사소통능력, 발전가능성(각 20점, 100점 만점, 평가항목 순서는 중요도 순, 각 항목의 최저점은 0점)\r\nㅇ 최종합격자 선발\r\n - 전체 평가위원 점수의 산술평균에 가점을 합산한 최종점수 순으로 채용예정인원의 1배수 이내 선발\r\n - 전체 평가위원 점수의 산술평균이 60점 미만인 자는 불합격(과락)\r\n - 면접 점수가 동점인 경우 다음 순서대로 우선 선발\r\n   - ① 「국가유공자 등 예우 및 지원에 관한 법률」 제31조 제3항에 의한 취업지원대상자, ② 면접 상위 평가항목이 고득점인 자\r\nㅇ 합격자 발표 예정일: 2027.01.08.\r\n\r\n[합격자 등록 및 임용]\r\nㅇ 임용후보자 등록\r\n - 최종합격자에 한하여 제출서류 안내\r\n - 등록 기간: 2027.01.08. ~ 2027.01.13.\r\nㅇ 임용 예정일: 2027.01.15.(금)\r\nㅇ 예비합격자 운영\r\n - 예비합격자 운영에 관한 사항은 본원 ?직원 채용 및 시험 등에 관한 지침?에 따름",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308206",
-    "raw": {
-      "recrutPblntSn": 308206,
-      "pblntInstCd": "C0004",
-      "pbadmsStdInstCd": "B551191",
-      "instNm": "강원대학교병원",
-      "ncsCdLst": "R600006",
-      "ncsCdNmLst": "보건.의료",
-      "hireTypeLst": "R1060",
-      "hireTypeNmLst": "청년인턴(체험형)",
-      "workRgnLst": "R3018",
-      "workRgnNmLst": "강원",
-      "recrutSe": "R2010",
-      "recrutSeNm": "신입",
-      "prefCondCn": "보훈, 장애인",
-      "recrutNope": 4,
-      "pbancBgngYmd": "20261218",
-      "pbancEndYmd": "20270101",
-      "recrutPbancTtl": "2026-52(중증 장애인 청년인턴) 채용공고",
-      "srcUrl": "https://knuh.fairyhr.com/announcement/detail/138",
-      "replmprYn": "N",
-      "aplyQlfcCn": "? 임용예정일(2027년 1월 15일 기준 「청년고용촉진 특별법 시행령」 제2조에 따른 만 15세 이상 만 34세 이하인 자)\r\n   ※ 「제대군인지원에 관한 법률」 제16조 및 동법 제2조에 따른 ‘제대군인’ 및 「병역법」 제26조 제1항 각 호에 해당하여 복무를 완료한 ‘사회복무요원’은 지원 가능 연령이 다음과 같이 연장됨\r\n(복무기간) 1년 미만: 1세 / 1년 이상 2년 미만: 2세 / 2년 이상: 3세\r\n?「장애인고용촉진 및 직업재활법」상 중증 장애인\r\n? 임용일부터 근무가 가능한 자\r\n? 본원 「인사규정」 제22조의 임용결격사유에 해당하지 않는 자",
-      "disqlfcRsn": "1. 금고이상의 형을 받고 그 집행이 종료되거나 또는 집행을 받지 아니하기로 확정된 후 5년을 경과하지 아니한 자\r\n2. 금고이상의 형을 받고 그 집행유예기간이 만료된 날로부터 2년을 경과하지 아니한 자 \r\n3. 금고이상의 형의 선고유예를 받고 그 선고유예기간 중에 있는 자\r\n4. 법원의 판결 또는 다른 법률에 의하여 자격이 상실되거나 정지된 자\r\n5. 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 규정된 죄를 범한 사람으로서 100만원 이상의 벌금형을 선고받고 그 형이 확정된 후 3년이 지나지 아니한 사람\r\n6. 미성년자에 대한 다음 각 목의 어느 하나에 해당하는 죄를 저질러 파면ㆍ해임되거나 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 사람(집행유예를 선고받은 후 그 집행유예기간이 경과한 사람을 포함한다)\r\n  가. 「성폭력범죄의 처벌 등에 관한 특례법」 제2조에 따른 성폭력범죄\r\n  나. 「아동ㆍ청소년의 성보호에 관한 법률」 제2조제2호에 따른 아동ㆍ청소년대상 성범죄\r\n7. 다음 각 목의 어느 하나에 해당하여 파면ㆍ해임되거나 형 또는 치료감호를 선고받아 그 형 또는 치료감호가 확정된 사람(집행유예를 선고받은 후 그 집행유예기간이 경과한 사람을 포함한다)\r\n    가. 「아동복지법」 제3조제7의2호에 따른 아동학대 관련범죄\r\n    나. 「장애인복지법」 제2조제4항에 따른 장애인학대 관련범죄\r\n    다. 「노인복지법」 제1조의2제5호에 따른 노인학대 관련범죄\r\n8. 병역의무자로서 병역을 기피한 자\r\n9. 징계에 의하여 파면?해임 처분된 자로서 처분일로부터 파면은 5년, 해임은 3년을 경과하지 아니한 자. 다만, 직무와 관련된 부패행위로 당연퇴직, 파면?해임 처분된 자로서 처분일로부터 5년이 경과하지 아니한 자\r\n10. 사상이 불온하거나 불량한 소행이 있는 자로서 부적당하다고 인정된 자\r\n11. 전염병 질환자 또는 육체적?정신적 장애로 인하여 정상적인 업무수행이 곤란하다고 인정된 자\r\n12. “부패방지 및 국민권익위원회의 설치와 운영에 관한 법률” 제82조에 따른 비위면직자 등의 취업제한 적용을 받는 자\r\n13. 채용비리로 인한 부정합격자 또는 채용비리로 인한 채용 취소 후 5년이 지나지 아니한 자\r\n14. 기타 병원 업무수행에 부적당하다고 인정되는 자",
-      "scrnprcdrMthdExpln": "[서류전형]\r\nㅇ 합격자 선발 방법\r\n - 지원 요건 흠결 등 특별한 사정이 없고 자기소개서 성실 작성 여부가 확인되면 합격(적부평가로 합격자 배수 없음)\r\n   - 필수 제출서류 중 누락된 서류가 있거나, 자기소개서에 응답하지 않은 항목이 있을 경우 불합격\r\nㅇ 주의사항\r\n - 필수 지원 자격 외 지원자가 추가로 기재한 내역은 전형 평가에 반영하지 않고 면접전형에서 참고자료로 활용함\r\n - 지원서에 첨부하는 증빙서류는 지원 자격 및 가점 대상자 확인에만 사용되며 면접 등 평가위원에게 일절 공개하지 않음\r\nㅇ 합격자 발표 예정일: 2027.01.05.\r\n\r\n[면접전형]\r\nㅇ 전형 예정일: 2027.01.06.\r\nㅇ 서류전형 합격자에 한하여 일정 및 장소(본원 예정) 개별 안내 \r\nㅇ 평가 방법\r\n - 인성면접 또는 경험행동면접(조직적합성, 직무능력 등 평가)\r\n - 면접은 직종별 응시 인원에 따라 다대다 또는 다대일 방식으로 진행\r\n- 평가항목: 조직적합성, 인성 및 태도, 직무수행능력, 의사소통능력, 발전가능성(각 20점, 100점 만점, 평가항목 순서는 중요도 순, 각 항목의 최저점은 0점)\r\nㅇ 최종합격자 선발\r\n - 전체 평가위원 점수의 산술평균에 가점을 합산한 최종점수 순으로 채용예정인원의 1배수 이내 선발\r\n - 전체 평가위원 점수의 산술평균이 60점 미만인 자는 불합격(과락)\r\n - 면접 점수가 동점인 경우 다음 순서대로 우선 선발\r\n   - ① 「국가유공자 등 예우 및 지원에 관한 법률」 제31조 제3항에 의한 취업지원대상자, ② 면접 상위 평가항목이 고득점인 자\r\nㅇ 합격자 발표 예정일: 2027.01.08.\r\n\r\n[합격자 등록 및 임용]\r\nㅇ 임용후보자 등록\r\n - 최종합격자에 한하여 제출서류 안내\r\n - 등록 기간: 2027.01.08. ~ 2027.01.13.\r\nㅇ 임용 예정일: 2027.01.15.(금)\r\nㅇ 예비합격자 운영\r\n - 예비합격자 운영에 관한 사항은 본원 ?직원 채용 및 시험 등에 관한 지침?에 따름",
-      "prefCn": "[보훈]\r\n- 「국가유공자 등 예우 및 지원에 관한 법률」 등 보훈관계법률에 의한 취업지원대상자\r\n- 매 전형 만점의 5% 또는 10%(가점 비율은 '취업지원대상자 증명서'의 내용에 따름)\r\n- 취업지원대상자 증명서 제출 필요(공고일 이후 발급받은 것으로서 제출처에 '강원대학교병원'이 기재되어야 인정)\r\n- 직종(직무)별 채용예정인원이 3명 이하일 경우 보훈 가점을 부여하지 않음\r\n\r\n[장애인]\r\n- 「장애인고용촉진 및 직업재활법」에 의한 장애인\r\n- 매 전형 만점의 5%\r\n- 장애인증명서 제출 필요(중증장애인인 경우 '중증장애인 확인서' 함께 제출)\r\n\r\n* 적부 평가(서류전형)에는 가점 적용 안됨\r\n* 가점항목이 중복될 경우 가장 높은 가점 하나만 적용\r\n* 전형 과락자에게는 가점을 부여하지 않음(장애)\r\n* 전형별 원점수가 만점의 40% 미만인 과목이 있을 시 가점 부여하지 않음(보훈)",
-      "acbgCondLst": "R7010",
-      "acbgCondNmLst": "학력무관",
-      "nonatchRsn": null,
-      "ongoingYn": "Y",
-      "decimalDay": 0,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31365,7 +31254,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31414,56 +31303,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 2,
-      "files": [],
-      "steps": []
-    },
-    "is_new": false
-  },
-  {
-    "id": "alio-308200",
-    "source": "잡알리오",
-    "institution": "한전KDN",
-    "title": "한전KDN(주) 광주전남본부 순천지사 AMI분야 비정규직 모집공고",
-    "region": "전남광주",
-    "employment": "비정규직",
-    "category": "정보통신",
-    "headcount": "9",
-    "start_date": "2026-12-18",
-    "end_date": "2027-01-01",
-    "requirements": "1. 공통 지원자격\r\n- 일반 : 학력, 연령, 외국어 제한 없음\r\n- 병역 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 없는 자\r\n- 자격 : 건설업 기초 안전보건교육 이수자 또는 이수 가능자(계약 시 증빙)\r\n- 기타 : 당사 일용근로자 관리기준 제 14조(결격사유)에 해당하지 않는자(붙임1 참조)\r\n          주민등록상 주소지가 광주/전남지역인 자\r\n\r\n2. 직종별 지원자격\r\nKDN 조공\r\n- 해당분야 현장의 시공과 관련한 단순작업, 자재의 운반, 교통통제, 작업준비 등 보조업무 수행이 가능한 자\r\n- 배전 전주 승주없이 단말장치 시공업무 수행이 가능한 자",
-    "preferences": "자가차량 보유자(자동차보험/유효한 검사필증 必)-KDN조공 해당, AMI/ 전기/통신분야 현장업무 유경험자(100일 이상), AMI 분야 경력자 우대",
-    "selection": "- 1차(2  배수) : 서류전형\r\n- 2차(1  배수) : 면접전형(100점)\r\n※ 개별면접점수가 기준점수(55점) 미달인 경우에는 최종합격자를 선발하지 아니할 수 있음\r\n※ 1차(서류전형) 2배수 미달 시 적부평가로 시행",
-    "url": "https://job.alio.go.kr/recruitview.do?idx=308200",
-    "raw": {
-      "recrutPblntSn": 308200,
-      "pblntInstCd": "C0306",
-      "pbadmsStdInstCd": "B552059",
-      "instNm": "한전KDN",
-      "ncsCdLst": "R600020",
-      "ncsCdNmLst": "정보통신",
-      "hireTypeLst": "R1040",
-      "hireTypeNmLst": "비정규직",
-      "workRgnLst": "R3027",
-      "workRgnNmLst": "전남광주",
-      "recrutSe": "R2030",
-      "recrutSeNm": "신입+경력",
-      "prefCondCn": "자가차량 보유자(자동차보험/유효한 검사필증 必)-KDN조공 해당, AMI/ 전기/통신분야 현장업무 유경험자(100일 이상), AMI 분야 경력자 우대",
-      "recrutNope": 9,
-      "pbancBgngYmd": "20261218",
-      "pbancEndYmd": "20270101",
-      "recrutPbancTtl": "한전KDN(주) 광주전남본부 순천지사 AMI분야 비정규직 모집공고",
-      "srcUrl": ",",
-      "replmprYn": "N",
-      "aplyQlfcCn": "1. 공통 지원자격\r\n- 일반 : 학력, 연령, 외국어 제한 없음\r\n- 병역 : 병역법 제 76조에서 정한 병역의무 불이행 사실이 없는 자\r\n- 자격 : 건설업 기초 안전보건교육 이수자 또는 이수 가능자(계약 시 증빙)\r\n- 기타 : 당사 일용근로자 관리기준 제 14조(결격사유)에 해당하지 않는자(붙임1 참조)\r\n          주민등록상 주소지가 광주/전남지역인 자\r\n\r\n2. 직종별 지원자격\r\nKDN 조공\r\n- 해당분야 현장의 시공과 관련한 단순작업, 자재의 운반, 교통통제, 작업준비 등 보조업무 수행이 가능한 자\r\n- 배전 전주 승주없이 단말장치 시공업무 수행이 가능한 자",
-      "disqlfcRsn": "1) 피성년후견인 \r\n2) 파산선고를 받고 복권되지 아니한 자 \r\n3) 금고 이상의 실형을 선고 받고 그 집행이 끝나거나(집행이 끝난 것으로 보는 경우를 포함한다) 집행이 면제된 날로부터 5년이 지나지 아니한 사람 \r\n4) 금고 이상의 형의 집행유예를 선고 받고 그 유예기간이 끝난 날로부터 2년이 지나지 아니한 사람 \r\n5) 금고 이상의 형의 선고유예를 받은 경우에 그 선고유예 기간 중에 있는 사람 \r\n6) 징계로 해임처분을 받은 때부터 5년이 지나지 아니한 사람\r\n7) 법원의 판결 또는 법률에 의하여 자격이 상실 또는 정지된 사람 \r\n8) 공무원 또는 「공공기관의 운영에 관한 법률」에서 정한 공공기관의 임직원으로 재직 중 직무와 관련하여 「형법」 제355조(횡령, 배임) 및\r\n제356조(업무상의 횡령과 배임)에 규정된 죄를 범한 자로서 300만원 이상의 벌금형을 선고받고 그 형이 확정된 후 2년이 지나지 아니한 사람\r\n9)「공직자윤리법」 제17조 및 「부패방지 및 국민권익위원회의 설치와 운영에 관한 법률」 제82조에 따라 취업제한 적용을 받는 사람\r\n10)「국가공무원법」 제33조제6호의또는 제6호의4에 해당하는 사람\r\n11) 「병역법」 제76조에서 정한 병역의무 불이행자\r\n12) 신체검사 결과 불합격으로 판정된 사람\r\n13) 색각 이상자(통신 및 전기분야에 한정한다)\r\n14) 입사 제출서류에 허위사실이 발견된 사람\r\n15) 입사 전·후 위계(僞計) 또는 위·변조 증빙 사실이 발견된 사람\r\n16) 그 밖에 직원으로서 부적격하다고 판정된 사람",
-      "scrnprcdrMthdExpln": "- 1차(2  배수) : 서류전형\r\n- 2차(1  배수) : 면접전형(100점)\r\n※ 개별면접점수가 기준점수(55점) 미달인 경우에는 최종합격자를 선발하지 아니할 수 있음\r\n※ 1차(서류전형) 2배수 미달 시 적부평가로 시행",
-      "prefCn": "- 자가차량 보유자(자동차보험, 유효한 검사필증 必) - KDN조공 해당\r\n- AMI, 전기, 통신분야 현장업무 유경험자(100일 이상)\r\n- AMI 분야 경력자 우대",
-      "acbgCondLst": "R7010",
-      "acbgCondNmLst": "학력무관",
-      "nonatchRsn": null,
-      "ongoingYn": "Y",
-      "decimalDay": 0,
+      "decimalDay": 1,
       "files": [],
       "steps": []
     },
@@ -31512,7 +31352,7 @@
       "acbgCondNmLst": "학력무관,중졸이하,고졸",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31561,7 +31401,7 @@
       "acbgCondNmLst": "학력무관,석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31610,7 +31450,7 @@
       "acbgCondNmLst": "석사",
       "nonatchRsn": "* 입사지원서는 산업연구원 온라인 채용사이트 양식 활용",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31659,7 +31499,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31708,7 +31548,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31757,7 +31597,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31806,7 +31646,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -31855,7 +31695,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -31904,7 +31744,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -32077,7 +31917,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 2,
+      "decimalDay": 1,
       "files": [],
       "steps": []
     },
@@ -32126,7 +31966,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 2,
+      "decimalDay": 1,
       "files": [],
       "steps": []
     },
@@ -32175,7 +32015,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -32224,7 +32064,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -32273,7 +32113,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 2,
+      "decimalDay": 1,
       "files": [],
       "steps": []
     },
@@ -32446,7 +32286,7 @@
       "acbgCondNmLst": "학력무관,대졸(2~3년),대졸(4년)",
       "nonatchRsn": "입사지원서는 온라인(항목별 개별페이지)으로 작성가능하여 별도 첨부 불가, 지원서 작성 시 확인 가능",
       "ongoingYn": "Y",
-      "decimalDay": 24,
+      "decimalDay": 23,
       "files": [],
       "steps": []
     },
@@ -32495,7 +32335,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": "입사지원서는 온라인(항목별 개별페이지)으로 작성가능하여 별도 첨부 불가, 지원서 작성 시 확인 가능",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -32544,7 +32384,7 @@
       "acbgCondNmLst": "석사",
       "nonatchRsn": "입사지원서는 온라인(항목별 개별페이지)으로 작성가능하여 별도 첨부 불가, 지원서 작성 시 확인 가능",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -32593,7 +32433,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "입사지원서는 온라인(항목별 개별페이지)으로 작성가능하여 별도 첨부 불가, 지원서 작성 시 확인 가능",
       "ongoingYn": "Y",
-      "decimalDay": 6,
+      "decimalDay": 5,
       "files": [],
       "steps": []
     },
@@ -32642,7 +32482,7 @@
       "acbgCondNmLst": "학력무관,박사",
       "nonatchRsn": "입사지원서 온라인 제출 : https://nims.recruiter.co.kr/career/home",
       "ongoingYn": "Y",
-      "decimalDay": 4,
+      "decimalDay": 3,
       "files": [],
       "steps": []
     },
@@ -32815,7 +32655,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 3,
+      "decimalDay": 2,
       "files": [],
       "steps": []
     },
@@ -32926,7 +32766,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 339,
+      "decimalDay": 338,
       "files": [],
       "steps": []
     },
@@ -33161,7 +33001,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 89,
+      "decimalDay": 88,
       "files": [],
       "steps": []
     },
@@ -33210,7 +33050,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33259,7 +33099,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 35,
+      "decimalDay": 34,
       "files": [],
       "steps": []
     },
@@ -33308,7 +33148,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33357,7 +33197,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33406,7 +33246,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33455,7 +33295,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "해당사항 없음",
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33504,7 +33344,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33553,7 +33393,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33602,7 +33442,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33651,7 +33491,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33700,7 +33540,7 @@
       "acbgCondNmLst": "대졸(4년),석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33749,7 +33589,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33798,7 +33638,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": "1. 입사지원서의 경우, 본원 교육인재개발실 홈페이지를 통한 온라인 접수 시행 - 모집 공고 내용 참고 \r\n2. 직무기술서는 의과전공의 수련계획서로 갈음",
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33847,7 +33687,7 @@
       "acbgCondNmLst": "대졸(4년),석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 32,
+      "decimalDay": 31,
       "files": [],
       "steps": []
     },
@@ -33896,7 +33736,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 322,
+      "decimalDay": 321,
       "files": [],
       "steps": []
     },
@@ -33945,7 +33785,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -33994,7 +33834,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34043,7 +33883,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34092,7 +33932,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34141,7 +33981,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34190,7 +34030,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34239,7 +34079,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34288,7 +34128,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34337,7 +34177,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -34386,7 +34226,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": "공고문 참고",
       "ongoingYn": "Y",
-      "decimalDay": 5,
+      "decimalDay": 4,
       "files": [],
       "steps": []
     },
@@ -34497,7 +34337,7 @@
       "acbgCondNmLst": "대졸(4년),석사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -34546,7 +34386,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -34595,7 +34435,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -34644,7 +34484,7 @@
       "acbgCondNmLst": "대졸(4년)",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -34693,7 +34533,7 @@
       "acbgCondNmLst": "대졸(4년),석사,박사",
       "nonatchRsn": "해당없음",
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -34742,7 +34582,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 21,
+      "decimalDay": 20,
       "files": [],
       "steps": []
     },
@@ -34853,7 +34693,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -35088,7 +34928,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 222,
+      "decimalDay": 221,
       "files": [],
       "steps": []
     },
@@ -35137,7 +34977,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 180,
+      "decimalDay": 179,
       "files": [],
       "steps": []
     },
@@ -35248,7 +35088,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -35297,7 +35137,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -35408,7 +35248,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 187,
+      "decimalDay": 186,
       "files": [],
       "steps": []
     },
@@ -35457,7 +35297,7 @@
       "acbgCondNmLst": "박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 180,
+      "decimalDay": 179,
       "files": [],
       "steps": []
     },
@@ -35692,7 +35532,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 133,
+      "decimalDay": 132,
       "files": [],
       "steps": []
     },
@@ -35803,7 +35643,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -35914,7 +35754,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 62,
+      "decimalDay": 61,
       "files": [],
       "steps": []
     },
@@ -36211,7 +36051,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -36322,7 +36162,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 20,
+      "decimalDay": 19,
       "files": [],
       "steps": []
     },
@@ -36371,7 +36211,7 @@
       "acbgCondNmLst": "석사,박사",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -36420,7 +36260,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -36469,7 +36309,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 10,
+      "decimalDay": 9,
       "files": [],
       "steps": []
     },
@@ -36580,7 +36420,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 364,
+      "decimalDay": 363,
       "files": [],
       "steps": []
     },
@@ -37993,7 +37833,7 @@
       "acbgCondNmLst": "학력무관",
       "nonatchRsn": null,
       "ongoingYn": "Y",
-      "decimalDay": 8765,
+      "decimalDay": 8764,
       "files": [],
       "steps": []
     },
